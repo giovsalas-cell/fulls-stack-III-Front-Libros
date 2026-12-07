@@ -1,22 +1,20 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { TestBed } from '@angular/core/testing';
+import { provideHttpClient } from '@angular/common/http';
+import { provideHttpClientTesting } from '@angular/common/http/testing';
+import { provideRouter } from '@angular/router';
 
 import { LibroListaComponent } from './libro-lista.component';
 
 describe('LibroListaComponent', () => {
-  let component: LibroListaComponent;
-  let fixture: ComponentFixture<LibroListaComponent>;
-
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [LibroListaComponent],
+      providers: [provideRouter([]), provideHttpClient(), provideHttpClientTesting()],
     }).compileComponents();
-
-    fixture = TestBed.createComponent(LibroListaComponent);
-    component = fixture.componentInstance;
-    await fixture.whenStable();
   });
 
   it('should create', () => {
-    expect(component).toBeTruthy();
+    const fixture = TestBed.createComponent(LibroListaComponent);
+    expect(fixture.componentInstance).toBeTruthy();
   });
 });
