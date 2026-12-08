@@ -1,0 +1,8 @@
+[33m55abe30[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Integra SonarQube con reporte de cobertura
+[33m6153448[m Agrega pruebas de componentes y completa la cobertura
+[33m77578bf[m Configura Karma y corrige pruebas existentes
+[33mea2a5d4[m docs: README con operaciones CRUD, arquetipo MVC y patrones de diseño
+[33m1330624[m first commit
+[33m13c29a3[m feat: rutas, barra de navegacion y estilos tipo tienda online
+[33m0581be4[m feat: componente de lista de libros con GET y DELETE
+[33m50e1218[m feat: modelo Libro y servicio HTTP con operaciones CRUD
